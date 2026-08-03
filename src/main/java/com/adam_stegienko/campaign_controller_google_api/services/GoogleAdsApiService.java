@@ -15,17 +15,17 @@ import com.adam_stegienko.campaign_controller_google_api.dto.CampaignInfo;
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.google.ads.googleads.lib.utils.FieldMasks;
-import com.google.ads.googleads.v21.enums.CampaignStatusEnum.CampaignStatus;
-import com.google.ads.googleads.v21.resources.Campaign;
-import com.google.ads.googleads.v21.services.CampaignOperation;
-import com.google.ads.googleads.v21.services.CampaignServiceClient;
-import com.google.ads.googleads.v21.services.GoogleAdsRow;
-import com.google.ads.googleads.v21.services.GoogleAdsServiceClient;
-import com.google.ads.googleads.v21.services.GoogleAdsServiceClient.SearchPagedResponse;
-import com.google.ads.googleads.v21.services.MutateCampaignResult;
-import com.google.ads.googleads.v21.services.MutateCampaignsResponse;
-import com.google.ads.googleads.v21.services.SearchGoogleAdsRequest;
-import com.google.ads.googleads.v21.utils.ResourceNames;
+import com.google.ads.googleads.v25.enums.CampaignStatusEnum.CampaignStatus;
+import com.google.ads.googleads.v25.resources.Campaign;
+import com.google.ads.googleads.v25.services.CampaignOperation;
+import com.google.ads.googleads.v25.services.CampaignServiceClient;
+import com.google.ads.googleads.v25.services.GoogleAdsRow;
+import com.google.ads.googleads.v25.services.GoogleAdsServiceClient;
+import com.google.ads.googleads.v25.services.GoogleAdsServiceClient.SearchPagedResponse;
+import com.google.ads.googleads.v25.services.MutateCampaignResult;
+import com.google.ads.googleads.v25.services.MutateCampaignsResponse;
+import com.google.ads.googleads.v25.services.SearchGoogleAdsRequest;
+import com.google.ads.googleads.v25.utils.ResourceNames;
 
 @Service
 @ConditionalOnProperty(name = "api.googleads.enabled", havingValue = "true", matchIfMissing = false)

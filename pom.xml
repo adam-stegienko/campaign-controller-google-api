@@ -73,7 +73,7 @@
     <dependency>
         <groupId>com.google.api-ads</groupId>
         <artifactId>google-ads</artifactId>
-        <version>40.0.0</version> <!-- or latest version -->
+        <version>44.0.0</version>
         <exclusions>
             <exclusion>
                 <groupId>org.slf4j</groupId>
@@ -88,7 +88,7 @@
     <dependency>
       <groupId>com.google.api-ads</groupId>
       <artifactId>ads-lib</artifactId>
-      <version>	5.7.0</version>
+      <version>5.13.0</version>
       <exclusions>
         <exclusion>
             <groupId>org.slf4j</groupId>

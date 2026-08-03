@@ -9,8 +9,8 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 import com.google.ads.googleads.lib.GoogleAdsClient;
-import com.google.ads.googleads.v21.services.CampaignServiceClient;
-import com.google.ads.googleads.v21.services.GoogleAdsServiceClient;
+import com.google.ads.googleads.v25.services.CampaignServiceClient;
+import com.google.ads.googleads.v25.services.GoogleAdsServiceClient;
 import com.google.auth.oauth2.ServiceAccountCredentials;
 
 @Configuration
@@ -54,7 +54,7 @@ public class GoogleAdsApiConfiguration {
         if (googleAdsClient == null) {
             return null; // Return null if Google Ads client is not configured
         }
-        return googleAdsClient.getVersion21().createGoogleAdsServiceClient();
+        return googleAdsClient.getVersion25().createGoogleAdsServiceClient();
     }
 
     @Bean
@@ -62,6 +62,6 @@ public class GoogleAdsApiConfiguration {
         if (googleAdsClient == null) {
             return null; // Return null if Google Ads client is not configured
         }
-        return googleAdsClient.getVersion21().createCampaignServiceClient();
+        return googleAdsClient.getVersion25().createCampaignServiceClient();
     }
 }
